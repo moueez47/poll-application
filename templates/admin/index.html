@@ -1,0 +1,27 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+<div id="content-main">
+
+    <h1>Welcome to Polls Administration</h1>
+
+    <p>Manage your polling application from here.</p>
+
+    <h2>Questions Management</h2>
+
+    <ul>
+        <li>
+            <a href="{% url 'admin:polls_question_changelist' %}">
+                View All Questions
+            </a>
+        </li>
+
+        <li>
+            <a href="{% url 'admin:polls_question_add' %}">
+                Add New Question
+            </a>
+        </li>
+    </ul>
+
+</div>
+{% endblock %}
